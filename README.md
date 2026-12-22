@@ -23,3 +23,8 @@ your own local keystore; no keystore or passwords are kept in this
 repository.
 
 Developer: Arpit Kumar Chaudhary (RMLIMS Lucknow)
+
+## License
+
+This project is licensed under the GNU General Public License v3.0 -
+see the [LICENSE](LICENSE) file for details.
