@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Study Tracker icon: calendar page with an open book and a done checkmark. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Calendar page -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,32 h40 a6,6 0 0 1 6,6 v36 a6,6 0 0 1 -6,6 h-40 a6,6 0 0 1 -6,-6 v-36 a6,6 0 0 1 6,-6 z" />
+    <!-- Header band -->
+    <path
+        android:fillColor="#42A5F5"
+        android:pathData="M28,44 v-6 a6,6 0 0 1 6,-6 h40 a6,6 0 0 1 6,6 v6 z" />
+    <!-- Binder rings -->
+    <path
+        android:fillColor="#FFCA28"
+        android:pathData="M38,38 v-9 a2.5,2.5 0 0 1 5,0 v9 z" />
+    <path
+        android:fillColor="#FFCA28"
+        android:pathData="M65,38 v-9 a2.5,2.5 0 0 1 5,0 v9 z" />
+    <!-- Calendar day dots -->
+    <path
+        android:fillColor="#90CAF9"
+        android:pathData="M38,49.2 m-1.8,0 a1.8,1.8 0 1,1 3.6,0 a1.8,1.8 0 1,1 -3.6,0" />
+    <path
+        android:fillColor="#90CAF9"
+        android:pathData="M46,49.2 m-1.8,0 a1.8,1.8 0 1,1 3.6,0 a1.8,1.8 0 1,1 -3.6,0" />
+    <path
+        android:fillColor="#90CAF9"
+        android:pathData="M62,49.2 m-1.8,0 a1.8,1.8 0 1,1 3.6,0 a1.8,1.8 0 1,1 -3.6,0" />
+    <path
+        android:fillColor="#90CAF9"
+        android:pathData="M70,49.2 m-1.8,0 a1.8,1.8 0 1,1 3.6,0 a1.8,1.8 0 1,1 -3.6,0" />
+    <!-- Open book -->
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M54,59 C49,55.5 43.5,54.5 37,55.5 L37,72.5 C43.5,71.5 49,72.5 54,76 C59,72.5 64.5,71.5 71,72.5 L71,55.5 C64.5,54.5 59,55.5 54,59 Z" />
+    <!-- Book page lines -->
+    <path
+        android:fillColor="#BBDEFB"
+        android:pathData="M40,60.5 h9 v1.6 h-9 z" />
+    <path
+        android:fillColor="#BBDEFB"
+        android:pathData="M40,64.5 h9 v1.6 h-9 z" />
+    <path
+        android:fillColor="#BBDEFB"
+        android:pathData="M59,60.5 h9 v1.6 h-9 z" />
+    <path
+        android:fillColor="#BBDEFB"
+        android:pathData="M59,64.5 h9 v1.6 h-9 z" />
+    <!-- Book spine -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M53.4,59.5 h1.2 v16 h-1.2 z" />
+    <!-- Done badge -->
+    <path
+        android:fillColor="#66BB6A"
+        android:pathData="M72,64 m-8,0 a8,8 0 1,1 16 0 a8,8 0 1,1 -16 0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M67.8,72.2 l2.8,2.8 l5.6,-5.6 l-1.6,-1.6 l-4,4 l-1.2,-1.2 z" />
+</vector>

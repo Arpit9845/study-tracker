@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!--
+      COMPLETE OFFLINE APP: no INTERNET permission, so the OS cannot give
+      the app network access. Permissions: POST_NOTIFICATIONS for revision
+      reminders (requested at runtime; the app works fully if denied),
+      plus WAKE_LOCK and RECEIVE_BOOT_COMPLETED which WorkManager needs
+      so the daily reminder check survives reboots. WorkManager's
+      ACCESS_NETWORK_STATE and FOREGROUND_SERVICE are removed below:
+      this app uses no network constraints and no expedited work.
+      Backup/restore/Excel export use the Storage Access Framework,
+      so no storage permission is needed.
+    -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission
+        android:name="android.permission.ACCESS_NETWORK_STATE"
+        tools:node="remove" />
+    <uses-permission
+        android:name="android.permission.FOREGROUND_SERVICE"
+        tools:node="remove" />
+
+    <application
+        android:name=".StudyApp"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.StudyTracker">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:theme="@style/Theme.StudyTracker">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Live timer notification actions (Pause/Resume/Stop/Skip).
+             Not exported: only this app's PendingIntents can reach it.
+             No new permissions: the chronometer is system-rendered. -->
+        <receiver
+            android:name=".notify.TimerActionReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.arpit.studytracker.timer.PAUSE" />
+                <action android:name="com.arpit.studytracker.timer.RESUME" />
+                <action android:name="com.arpit.studytracker.timer.STOP" />
+                <action android:name="com.arpit.studytracker.timer.SKIP_PHASE" />
+            </intent-filter>
+        </receiver>
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="com.arpit.studytracker.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+    </application>
+
+</manifest>
